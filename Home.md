@@ -1,5 +1,6 @@
 Welcome to the phpPildoras wiki!
 # Temario
+## Primera Parte
 ### Introducción a PHP
 * Lenguajes de cliente y lenguajes de servidor
 * Componentes de aplicaciones PHP.
@@ -16,6 +17,7 @@ Welcome to the phpPildoras wiki!
 * Bucles y condicionales.
 * Funciones.
 * Arrays.
+## Segunda Parte
 ### MySql
 * Lenguaje SQL.
 * Uso de PHPMyAdmin.
